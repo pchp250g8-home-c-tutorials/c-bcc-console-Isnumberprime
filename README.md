@@ -17,7 +17,7 @@ The program does the following:
       Greater than 2 - composite.
       The corresponding messages are displayed on the screen.
 6. The program waits for the "Enter" key to be pressed before terminating.
-Developed in the Microsoft Visual Studio integrated environment.
+Developed in the Embarcadero Rad Studio integrated environment.
 
 
 IsNumberPrime. ИС Rad Studio. Занятия по C. Простой Ввод/Вывод. Алгоритмы. Платформа Windows. Консольное приложение.
